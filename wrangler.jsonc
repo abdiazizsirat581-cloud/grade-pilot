@@ -1,0 +1,22 @@
+{
+  "name": "gradepilot",
+  "main": "src/worker.ts",
+  "compatibility_date": "2025-01-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": "./public"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "gradepilot-db",
+      "database_id": "080e04d0-98a0-4543-9369-81711f2d4ab9",
+      "migrations_dir": "./migrations"
+    }
+  ],
+  "vars": {
+    "APP_ENV": "production"
+  }
+}
