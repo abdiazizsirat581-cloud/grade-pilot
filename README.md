@@ -38,6 +38,7 @@ npm run dev
 ```
 
 Open `http://localhost:8787`.
+The development command explicitly sets `APP_ENV=local` so the session cookie works over local HTTP. Production uses secure cookies over HTTPS.
 
 The local migration uses `.wrangler/state/v3/d1`, separate from production. Never run the local migration against production.
 

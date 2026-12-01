@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "npm run build:css && wrangler dev --local",
+    "dev": "npm run build:css && wrangler dev --local --var APP_ENV:local",
     "build:css": "tailwindcss -i ./src/styles.css -o ./public/assets/styles.css --minify",
     "build": "npm run build:css && tsc --noEmit",
     "deploy": "npm run build && wrangler deploy",
